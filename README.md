@@ -15,8 +15,16 @@ reverse-engineer old hardware and firmware so it keeps working.
 | Project | What it is |
 |---|---|
 | [smartclock](https://github.com/charlieh0tel/smartclock) | HP / Agilent / Symmetricom SmartClock GPS receivers: monitoring tools, the firmware read and rewritten as C, and the boards mapped |
-| [mc683xx](https://github.com/charlieh0tel/mc683xx) | Motorola MC68331 emulator: the CPU32 core, SIM, QSM, and GPT, board files, a GDB stub, and Python bindings |
+| [smartclock-oncore-emulator](https://github.com/charlieh0tel/smartclock-oncore-emulator) | Drop-in replacement for the Motorola VP Oncore GPS engine in HP and Symmetricom SmartClocks: a u-blox LEA-M8T and an STM32 that speak the Oncore protocol |
 | [chronymon](https://github.com/charlieh0tel/chronymon) | Monitoring for chrony |
+| [centerclick-chrony](https://github.com/charlieh0tel/centerclick-chrony) | Mainline Linux, Debian, and chrony for the CenterClick NTP250 GPS time server, in place of the stock firmware |
+
+### Motorola CPU32
+
+| Project | What it is |
+|---|---|
+| [mc683xx](https://github.com/charlieh0tel/mc683xx) | Motorola MC68331 emulator: the CPU32 core, SIM, QSM, and GPT, board files, a GDB stub, and Python bindings |
+| [mc683xx-bdm](https://github.com/charlieh0tel/mc683xx-bdm) | USB background debug mode (BDM) pod for CPU32 microcontrollers: a Raspberry Pi Pico carrier board, Rust firmware and host tools, gdb, and Python scripting |
 
 ### Radio
 

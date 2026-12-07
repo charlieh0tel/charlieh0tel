@@ -35,7 +35,7 @@ reverse-engineer old hardware and firmware so it keeps working.
 | [asl-dmr-bridge](https://github.com/charlieh0tel/asl-dmr-bridge) | AllStarLink to DMR bridge |
 | [tamago](https://github.com/charlieh0tel/tamago) | Eggbeater antenna dimension generator with nec2c in the tuning loop |
 | [endfed](https://github.com/charlieh0tel/endfed) | End-fed random-wire length calculator, and the NEC work behind it |
-| [nec2-js](https://github.com/charlieh0tel/nec2-js) | NEC-2 antenna modeling for JavaScript: nec2c and nec2++ compiled to WebAssembly, plus a deck builder |
+| [nec2-js](https://github.com/charlieh0tel/nec2-js) | NEC-2 antenna modeling for JavaScript: nec2c and nec2++ compiled to WebAssembly |
 | [sinad_meter](https://github.com/charlieh0tel/sinad_meter) | Software SINAD meter for receiver sensitivity testing, from a sound card or Analog Discovery 3 |
 | [weather-rs](https://github.com/charlieh0tel/weather-rs) | METARs, NWS forecasts, and alerts: printed, spoken, saved as audio, or played on an AllStar node |
 

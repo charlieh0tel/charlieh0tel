@@ -67,9 +67,11 @@ reverse-engineer old hardware and firmware so it keeps working.
 
 ### Old iron
 
-[pdp11_stuff](https://github.com/charlieh0tel/pdp11_stuff) |
-[gcc-pdp11](https://github.com/charlieh0tel/gcc-pdp11) |
-[vax_stuff](https://github.com/charlieh0tel/vax_stuff)
+| Project | What it is |
+|---|---|
+| [pdp11_stuff](https://github.com/charlieh0tel/pdp11_stuff) | PDP-11 work: a scripted 2.11BSD disk image build for SIMH, and ROM dumps from MRV11-C cards |
+| [gcc-pdp11](https://github.com/charlieh0tel/gcc-pdp11) | pdp11-aout cross toolchain (binutils 2.47, GCC 16.2.0) for 2.11BSD |
+| [vax_stuff](https://github.com/charlieh0tel/vax_stuff) | Scripted SIMH installs of NetBSD and 4.3BSD-Quasijarus on an emulated MicroVAX 3900 |
 
 ---
 

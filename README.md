@@ -40,7 +40,7 @@ reverse-engineer old hardware and firmware so it keeps working.
 | [ee-dev-process](https://github.com/charlieh0tel/ee-dev-process) | PCB design and assembly checklists: schematic, layout, library review, release package, and MCO |
 | [ee_tooling](https://github.com/charlieh0tel/ee_tooling) | KiCad tooling: fab release packages, DRC/ERC rules, style checks, placement scoring, via stitching, and design review |
 | [kicad_libs](https://github.com/charlieh0tel/kicad_libs) | My KiCad 10 symbols, footprints, 3D models, and part datasheets |
-| [ee-calcs](https://github.com/charlieh0tel/ee-calcs) | EE calculators (CAN bit timing, pi-pad attenuators, thermistors) and an Agilent scope serial decoder |
+| [ee-calcs](https://github.com/charlieh0tel/ee-calcs) | EE calculators: CAN bit timing, pi-pad attenuators, and thermistors |
 | [ee_stuff](https://github.com/charlieh0tel/ee_stuff) | Design derivations, published as [PDFs](https://charlieh0tel.github.io/ee_stuff/), and older boards |
 | [ut325f-rs](https://github.com/charlieh0tel/ut325f-rs) | Rust tools for the UNI-T UT325F thermometer |
 | [temper](https://github.com/charlieh0tel/temper) | PCsensor TEMPerGold/TEMPerHUM: Rust library, CLI, and Linux IIO daemon |

@@ -18,22 +18,29 @@ reverse-engineer old hardware and firmware so it keeps working.
 | [oncore-vp](https://github.com/charlieh0tel/oncore-vp) | Motorola VP Oncore GPS engine (HP 58503A, Z3801A, Z3805A): memory map, clocking, and board notes |
 | [chronymon](https://github.com/charlieh0tel/chronymon) | Monitoring for chrony |
 | [centerclick-chrony](https://github.com/charlieh0tel/centerclick-chrony) | Mainline Linux, Debian, and chrony for the CenterClick NTP250 GPS time server |
+| [hp-z3817a](https://github.com/charlieh0tel/hp-z3817a) | HP Z3817A GPS time and frequency receiver: partly reverse-engineered schematic of its power and interface board, and a breakout board |
 | **Motorola CPU32** | |
 | [mc683xx](https://github.com/charlieh0tel/mc683xx) | Motorola MC68331 emulator: CPU32 core, SIM, QSM, GPT, board files, GDB stub, and Python bindings |
 | [mc683xx-bdm](https://github.com/charlieh0tel/mc683xx-bdm) | USB BDM pod for CPU32 microcontrollers: Raspberry Pi Pico carrier board, Rust firmware and host tools, gdb, and Python |
 | **Radio** | |
 | [rotaryclub](https://github.com/charlieh0tel/rotaryclub) | Pseudo-Doppler radio direction-finding system |
+| [ddf_array](https://github.com/charlieh0tel/ddf_array) | Antenna switching boards for a 4-element pseudo-Doppler DF array, 2 m to 33 cm |
 | [asl-dmr-bridge](https://github.com/charlieh0tel/asl-dmr-bridge) | AllStarLink to DMR bridge |
 | [tamago](https://github.com/charlieh0tel/tamago) | Eggbeater antenna dimension generator, tuned with nec2c |
 | [endfed](https://github.com/charlieh0tel/endfed) | End-fed random-wire length calculator and the NEC work behind it |
 | [nec2-js](https://github.com/charlieh0tel/nec2-js) | NEC-2 for JavaScript: nec2c and nec2++ compiled to WebAssembly |
 | [sinad_meter](https://github.com/charlieh0tel/sinad_meter) | Software SINAD meter for receiver sensitivity, from a sound card or Analog Discovery 3 |
 | [weather-rs](https://github.com/charlieh0tel/weather-rs) | METARs, NWS forecasts, and alerts: printed, spoken, saved as audio, or played on AllStar |
+| [tbox](https://github.com/charlieh0tel/tbox) | Transceiver companion box: two headsets, mixable mics, PTT, and rig-specific cables (KiCad) |
+| [rpi_hats](https://github.com/charlieh0tel/rpi_hats) | Raspberry Pi HATs: SA818 radio, NiceRF LoRa, and HAT board templates (KiCad) |
+| [emi_magloop](https://github.com/charlieh0tel/emi_magloop) | Magnetic loop antenna preamp and coupler (KiCad) |
 | **Electrical engineering and lab tools** | |
 | [ee-instruments](https://github.com/charlieh0tel/ee-instruments) | Instrument drivers for lab equipment |
 | [agilent-82357](https://github.com/charlieh0tel/agilent-82357) | User-space pyvisa backend for Agilent/Keysight 82357A and 82357B USB/GPIB adapters |
 | [ee-dev-process](https://github.com/charlieh0tel/ee-dev-process) | PCB design and assembly checklists: schematic, layout, library review, release package, and MCO |
 | [ee_tooling](https://github.com/charlieh0tel/ee_tooling) | KiCad tooling: fab release packages, DRC/ERC rules, style checks, placement scoring, via stitching, and design review |
+| [kicad_libs](https://github.com/charlieh0tel/kicad_libs) | My KiCad symbols, footprints, 3D models, and datasheets |
+| [ee_stuff](https://github.com/charlieh0tel/ee_stuff) | Design derivations, published as [PDFs](https://charlieh0tel.github.io/ee_stuff/), and older boards |
 | [ut325f-rs](https://github.com/charlieh0tel/ut325f-rs) | Rust tools for the UNI-T UT325F thermometer |
 | [temper](https://github.com/charlieh0tel/temper) | PCsensor TEMPerGold/TEMPerHUM: Rust library, CLI, and Linux IIO daemon |
 | [labtracer](https://github.com/charlieh0tel/labtracer) | Python driver for Jeio Tech LabTracer lab ovens (RS-232) |
